@@ -1,0 +1,8 @@
+[
+  {"sku":"SKU-1001","producto":"Cajas de cartón 40×30","pasillo":"A-01","stockActual":42,"stockMinimo":20,"costoUnitario":1.85},
+  {"sku":"SKU-1002","producto":"Cinta de embalaje reforzada","pasillo":"A-03","stockActual":12,"stockMinimo":15,"costoUnitario":3.2},
+  {"sku":"SKU-1003","producto":"Film stretch industrial","pasillo":"B-02","stockActual":78,"stockMinimo":25,"costoUnitario":8.75},
+  {"sku":"SKU-1004","producto":"Etiquetas térmicas 100×150","pasillo":"C-01","stockActual":30,"stockMinimo":12,"costoUnitario":5.4},
+  {"sku":"SKU-1005","producto":"Guantes de protección talla M","pasillo":"D-04","stockActual":9,"stockMinimo":10,"costoUnitario":4.6},
+  {"sku":"SKU-1006","producto":"Fleje plástico 12 mm","pasillo":"B-05","stockActual":56,"stockMinimo":18,"costoUnitario":2.15}
+]
